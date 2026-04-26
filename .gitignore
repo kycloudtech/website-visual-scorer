@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Private data — DO NOT COMMIT
+references/industry-benchmarks-private.md
+data/client-evaluations/
+*.private.md
+
+# Build artifacts
+*.zip
+*.skill
